@@ -21,7 +21,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "check": "tsc -p tsconfig.json --noEmit",
-    "test": "npm run build && node --test tests/*.test.mjs",
+    "test": "npm run build && node scripts/run-tests.mjs",
     "scan": "node scripts/verify-public.mjs",
     "verify": "npm run check && npm test && npm run scan",
     "prepack": "npm run verify"
