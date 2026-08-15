@@ -1,0 +1,8 @@
+[
+  {
+    "campaign": { "id": "2001", "name": "Synthetic Search" },
+    "adGroup": { "id": "3001", "name": "Synthetic Group" },
+    "searchTermView": { "searchTerm": "unrelated synthetic query", "status": "NONE" },
+    "metrics": { "clicks": "25", "conversions": 0, "costMicros": "75000000" }
+  }
+]

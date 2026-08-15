@@ -1,0 +1,35 @@
+# Dependencies and builds
+node_modules/
+dist/
+coverage/
+*.tgz
+
+# Secrets and local profiles
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+profiles.local.json
+*.key.json
+
+# Local project control and evidence
+AGENTS.md
+PROJECT_MEMORY.md
+PROJECT_STATE.md
+DECISIONS.md
+CONTEXT.md
+SECRETS_INDEX.md
+RUNBOOK.md
+context/
+handoffs/
+audit/
+data/
+work/
+outputs/
+indexes/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.log

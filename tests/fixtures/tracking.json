@@ -1,0 +1,11 @@
+[
+  {
+    "conversionAction": {
+      "id": "1001",
+      "name": "Qualified lead",
+      "status": "ENABLED",
+      "primaryForGoal": true,
+      "includeInConversionsMetric": true
+    }
+  }
+]

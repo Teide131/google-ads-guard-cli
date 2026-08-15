@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Ads Guard"
+  short_description: "Audit Google Ads data with read-only evidence gates"
+  default_prompt: "Use $google-ads-guard to audit this Google Ads export and produce evidence-backed recommendations."

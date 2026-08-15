@@ -1,0 +1,55 @@
+{
+  "name": "google-ads-guard-cli",
+  "version": "0.1.0",
+  "description": "Read-only Google Ads evidence, audits, and guarded recommendations for operators and AI agents",
+  "type": "module",
+  "bin": {
+    "google-ads-guard": "dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "examples/profile.example.json",
+    "skills/google-ads-guard",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "scan": "node scripts/verify-public.mjs",
+    "verify": "npm run check && npm test && npm run scan",
+    "prepack": "npm run verify"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "google-ads",
+    "gaql",
+    "ppc",
+    "audit",
+    "read-only",
+    "ai-agent",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Teide131/google-ads-guard-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Teide131/google-ads-guard-cli/issues"
+  },
+  "homepage": "https://github.com/Teide131/google-ads-guard-cli#readme",
+  "dependencies": {
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "typescript": "^5.9.3"
+  }
+}

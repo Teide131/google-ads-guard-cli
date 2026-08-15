@@ -1,0 +1,29 @@
+{
+  "profileVersion": 1,
+  "name": "example-read-only",
+  "apiVersion": "v25",
+  "auth": {
+    "type": "gcloud",
+    "developerTokenEnv": "GOOGLE_ADS_DEVELOPER_TOKEN",
+    "expectedPrincipal": "operator@example.invalid"
+  },
+  "managerCustomerId": "1234567890",
+  "allowedCustomers": [
+    {
+      "id": "0987654321",
+      "name": "Example Customer",
+      "currencyCode": "USD",
+      "timeZone": "America/Los_Angeles"
+    }
+  ],
+  "policy": {
+    "maxRows": 1000,
+    "timeoutMs": 30000,
+    "maxRetries": 2,
+    "minimumClicks": 20,
+    "minimumConversions": 5,
+    "wasteCostMicros": 50000000,
+    "targetRoas": 2,
+    "maximumBudgetChangePercent": 10
+  }
+}
