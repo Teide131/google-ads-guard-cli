@@ -1,0 +1,49 @@
+name: Bug report
+description: Report a reproducible read-only CLI defect using synthetic account data
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Never include developer tokens, OAuth tokens, customer exports, or private account identifiers.
+  - type: input
+    id: version
+    attributes:
+      label: Google Ads Guard version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Node.js version, authentication provider type, and configured API version. Do not include secret values.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Use the example profile and synthetic IDs where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Redact account identities, paths, request payloads, and credentials.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed credentials, customer data, and private account identifiers.
+          required: true
